@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animated-vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt" android:drawable="@drawable/vd_motion">
+    <target
+        android:name="clip_path"
+        android:animation="@drawable/_avd_motion_in_no_alpha__0_res_0x7f08009b"/>
+    <target
+        android:name="root_group"
+        android:animation="@drawable/_avd_motion_in_no_alpha__1_res_0x7f08009c"/>
+</animated-vector>

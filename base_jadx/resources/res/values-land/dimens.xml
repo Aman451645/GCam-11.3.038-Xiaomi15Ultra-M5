@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="abc_action_bar_default_height_material">48dp</dimen>
+    <dimen name="mtrl_calendar_header_height_fullscreen">96dp</dimen>
+    <dimen name="photosphere_overlay_message_short_layout_height">113dp</dimen>
+    <dimen name="photosphere_overlay_message_short_layout_marginTop">0dp</dimen>
+    <dimen name="photosphere_overlay_message_short_layout_width">246dp</dimen>
+    <dimen name="sud_content_loading_frame_padding_bottom">24dp</dimen>
+    <dimen name="sud_content_loading_frame_padding_end">0dp</dimen>
+    <dimen name="sud_content_loading_frame_padding_start">0dp</dimen>
+    <dimen name="sud_glif_button_min_height">36dp</dimen>
+    <dimen name="sud_glif_card_height">560dp</dimen>
+    <dimen name="sud_glif_card_width">672dp</dimen>
+    <dimen name="sud_glif_content_padding_top">32dp</dimen>
+    <dimen name="sud_glif_description_margin_top">8dp</dimen>
+    <dimen name="sud_glif_footer_bar_min_height">52dp</dimen>
+    <dimen name="sud_glif_footer_bar_min_height_material_you">52dp</dimen>
+    <dimen name="sud_glif_footer_bar_padding_end_material_you">28dp</dimen>
+    <dimen name="sud_glif_footer_bar_padding_start_material_you">16dp</dimen>
+    <dimen name="sud_glif_footer_bar_padding_vertical_material_you">0dp</dimen>
+    <dimen name="sud_glif_footer_padding_end">28dp</dimen>
+    <dimen name="sud_glif_footer_padding_start">16dp</dimen>
+    <dimen name="sud_glif_footer_padding_vertical">0dp</dimen>
+    <dimen name="sud_glif_header_title_margin_bottom">0dp</dimen>
+    <dimen name="sud_glif_header_title_margin_top">24dp</dimen>
+    <dimen name="sud_glif_icon_margin_top">32dp</dimen>
+    <dimen name="sud_glif_margin_end">32dp</dimen>
+    <dimen name="sud_glif_margin_end_material_you">32dp</dimen>
+    <dimen name="sud_glif_margin_start">32dp</dimen>
+    <dimen name="sud_glif_margin_start_material_you">32dp</dimen>
+</resources>

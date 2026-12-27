@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:top="@dimen/voice_toggle_background_margin"
+        android:bottom="@dimen/voice_toggle_background_margin"
+        android:start="@dimen/voice_toggle_background_margin"
+        android:end="@dimen/voice_toggle_background_margin">
+        <shape android:shape="rectangle">
+            <corners android:radius="12dp"/>
+            <size android:height="@dimen/voice_toggle_background_size"/>
+            <size android:width="@dimen/voice_toggle_background_size"/>
+            <solid android:color="?attr/colorSurfaceContainer"/>
+        </shape>
+    </item>
+</layer-list>

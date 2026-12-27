@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animated-vector xmlns:android="http://schemas.android.com/apk/res/android" android:drawable="@drawable/vd_astro">
+    <target
+        android:name="main_group"
+        android:animation="@animator/scale_down"/>
+    <target
+        android:name="bottom_group"
+        android:animation="@animator/scale_down"/>
+    <target
+        android:name="top_group"
+        android:animation="@animator/scale_down"/>
+</animated-vector>

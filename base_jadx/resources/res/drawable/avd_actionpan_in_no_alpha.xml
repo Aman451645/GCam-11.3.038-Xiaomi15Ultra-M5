@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animated-vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt" android:drawable="@drawable/vd_actionpan">
+    <target
+        android:name="body_path"
+        android:animation="@drawable/_avd_actionpan_in_no_alpha__0_res_0x7f08005d"/>
+    <target
+        android:name="body_group"
+        android:animation="@drawable/_avd_actionpan_in_no_alpha__1_res_0x7f08005e"/>
+    <target
+        android:name="head_group"
+        android:animation="@drawable/_avd_actionpan_in_no_alpha__2_res_0x7f08005f"/>
+    <target
+        android:name="line1_path"
+        android:animation="@drawable/_avd_actionpan_in_no_alpha__3_res_0x7f080060"/>
+    <target
+        android:name="line1_group"
+        android:animation="@drawable/_avd_actionpan_in_no_alpha__4_res_0x7f080061"/>
+    <target
+        android:name="line2_path"
+        android:animation="@drawable/_avd_actionpan_in_no_alpha__5_res_0x7f080062"/>
+    <target
+        android:name="line2_group"
+        android:animation="@drawable/_avd_actionpan_in_no_alpha__6_res_0x7f080063"/>
+    <target
+        android:name="line3_path"
+        android:animation="@drawable/_avd_actionpan_in_no_alpha__7_res_0x7f080064"/>
+    <target
+        android:name="line3_group"
+        android:animation="@drawable/_avd_actionpan_in_no_alpha__8_res_0x7f080065"/>
+</animated-vector>

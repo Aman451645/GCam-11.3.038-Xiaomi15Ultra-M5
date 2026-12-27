@@ -1,0 +1,15 @@
+# Build outputs & intermediate work directories
+build/
+dist/
+splits/
+__pycache__/
+*.pyc
+*.pyo
+
+# Stock APKs & large third-party tools (hosted via GitHub Releases / fetch_splits.py)
+*.apk
+*.apkm
+*.zip
+*.jks
+tools/jadx-1.5.7/
+tools/apktool_3.0.3.jar
